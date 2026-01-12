@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Premium Moroccan Restaurant</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg-dark: #0F0F0F;
+      --gold: #C89B3C;
+      --red: #8B1E1E;
+      --text: #EAEAEA;
+      --muted: #9CA3AF;
+      --radius: 14px;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: var(--bg-dark);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    h1, h2, h3 {
+      font-family: 'Playfair Display', serif;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    img {
+      width: 100%;
+      display: block;
+      border-radius: var(--radius);
+    }
+
+    section {
+      padding: 80px 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    /* ---------- HERO ---------- */
+    .hero {
+      height: 100vh;
+      background: linear-gradient(rgba(0,0,0,.6), rgba(0,0,0,.6)),
+        url("https://images.unsplash.com/photo-1542528180-a1208c5169a5") center/cover no-repeat;
+      display: flex;
+      align-items: center;
+      text-align: center;
+    }
+
+    .hero-content {
+      width: 100%;
+    }
+
+    .hero h1 {
+      font-size: clamp(38px, 6vw, 60px);
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      color: var(--muted);
+      max-width: 600px;
+      margin: 0 auto 30px;
+      font-size: 18px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 14px 28px;
+      border-radius: var(--radius);
+      font-size: 16px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      transition: 0.3s;
+      margin: 5px;
+    }
+
+    .btn-primary {
+      background: var(--gold);
+      color: #000;
+      font-weight: 500;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      opacity: 0.9;
+    }
+
+    .btn-outline {
+      border: 1px solid var(--gold);
+      color: var(--gold);
+    }
+
+    .btn-outline:hover {
+      background: var(--gold);
+      color: #000;
+    }
+
+    /* ---------- ABOUT ---------- */
+    .about {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .about p {
+      color: var(--muted);
+      margin-top: 15px;
+    }
+
+    /* ---------- MENU ---------- */
+    .menu-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+      margin-top: 40px;
+    }
+
+    .menu-card {
+      background: #141414;
+      padding: 15px;
+      border-radius: var(--radius);
+      transition: 0.3s;
+    }
+
+    .menu-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .menu-card h3 {
+      margin: 15px 0 5px;
+    }
+
+    .menu-card p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    /* ---------- WHY US ---------- */
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 25px;
+      margin-top: 40px;
+    }
+
+    .feature {
+      background: #141414;
+      padding: 25px;
+      border-radius: var(--radius);
+      text-align: center;
+    }
+
+    .feature h3 {
+      margin-bottom: 10px;
+      color: var(--gold);
+    }
+
+    /* ---------- GALLERY ---------- */
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      margin-top: 40px;
+    }
+
+    /* ---------- CONTACT ---------- */
+    .contact-box {
+      background: #141414;
+      padding: 40px;
+      border-radius: var(--radius);
+      text-align: center;
+    }
+
+    .contact-box p {
+      color: var(--muted);
+      margin: 10px 0;
+    }
+
+    iframe {
+      width: 100%;
+      height: 300px;
+      border: none;
+      border-radius: var(--radius);
+      margin-top: 20px;
+    }
+
+    /* ---------- FOOTER ---------- */
+    footer {
+      padding: 30px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    /* ---------- MOBILE ---------- */
+    @media (max-width: 768px) {
+      .about {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-content">
+    <h1>Authentic Moroccan Cuisine<br>in Casablanca</h1>
+    <p>Experience traditional flavors, fresh ingredients, and a warm atmosphere crafted with passion.</p>
+    <a href="https://wa.me/212600000000" class="btn btn-primary">Reserve on WhatsApp</a>
+    <a href="#menu" class="btn btn-outline">View Menu</a>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about">
+  <div>
+    <h2>Our Story</h2>
+    <p>
+      For over 10 years, we have been serving authentic Moroccan dishes made with fresh local ingredients.
+      Every recipe tells a story of tradition, family, and passion.
+    </p>
+  </div>
+  <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9" alt="Restaurant">
+</section>
+
+<!-- MENU -->
+<section id="menu">
+  <h2>Menu Highlights</h2>
+  <div class="menu-grid">
+    <div class="menu-card">
+      <img src="https://images.unsplash.com/photo-1604908177522-9376fef96b9f">
+      <h3>Lamb Tagine</h3>
+      <p>Slow-cooked with spices and dried fruits</p>
+    </div>
+    <div class="menu-card">
+      <img src="https://images.unsplash.com/photo-1625944525533-473f1a3b7f3f">
+      <h3>Couscous Royal</h3>
+      <p>Traditional Friday special</p>
+    </div>
+    <div class="menu-card">
+      <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950">
+      <h3>Pastilla</h3>
+      <p>Sweet & savory perfection</p>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section>
+  <h2>Why Choose Us</h2>
+  <div class="features">
+    <div class="feature"><h3>Fresh Ingredients</h3><p>Daily sourced</p></div>
+    <div class="feature"><h3>Family Recipes</h3><p>Authentic taste</p></div>
+    <div class="feature"><h3>Cozy Atmosphere</h3><p>Feel at home</p></div>
+    <div class="feature"><h3>Fast Service</h3><p>No waiting</p></div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section>
+  <h2>Gallery</h2>
+  <div class="gallery">
+    <img src="https://images.unsplash.com/photo-1551218808-94e220e084d2">
+    <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de">
+    <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092">
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section>
+  <h2>Reserve Your Table</h2>
+  <div class="contact-box">
+    <p>📞 +212 6 00 00 00 00</p>
+    <p>📍 Casablanca, Morocco</p>
+    <p>🕒 Daily: 12:00 – 23:00</p>
+    <a href="https://wa.me/212600000000" class="btn btn-primary">WhatsApp Reservation</a>
+    <iframe 
+  src="https://www.google.com/maps?q=EFMiFsSQ5pDLzPG68&output=embed"
+  width="100%" 
+  height="400" 
+  style="border:0;" 
+  allowfullscreen="" 
+  loading="lazy">
+</iframe>
+
+  </div>
+</section>
+
+<footer>
+  © 2026
+</footer>
+
+</body>
+</html>
